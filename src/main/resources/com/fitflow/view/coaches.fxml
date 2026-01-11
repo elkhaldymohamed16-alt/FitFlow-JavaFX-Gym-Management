@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.fitflow.controller.CoachesController">
+    <center>
+        <VBox spacing="10.0" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+            </padding>
+            <children>
+                <Label styleClass="section-title" text="Coach List" />
+                <TableView fx:id="coachTable" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="coachIdCol" prefWidth="70.0" text="ID" />
+                        <TableColumn fx:id="coachNameCol" prefWidth="150.0" text="Name" />
+                        <TableColumn fx:id="coachSpecialtyCol" prefWidth="150.0" text="Specialty" />
+                        <TableColumn fx:id="coachPhoneCol" prefWidth="120.0" text="Phone" />
+                    </columns>
+                </TableView>
+            </children>
+        </VBox>
+    </center>
+    <right>
+        <VBox spacing="15.0" styleClass="card" BorderPane.alignment="CENTER">
+            <BorderPane.margin>
+                <Insets bottom="10.0" right="10.0" top="10.0" />
+            </BorderPane.margin>
+            <children>
+                <Label style="-fx-font-weight: bold;" text="Coach Details" />
+                <TextField fx:id="coachNameField" promptText="Name" />
+                <TextField fx:id="coachSpecialtyField" promptText="Specialty" />
+                <TextField fx:id="coachPhoneField" promptText="Phone" />
+                <Separator />
+                <Button fx:id="coachAddBtn" maxWidth="Infinity" styleClass="btn-success" text="Add Coach" />
+                <Button fx:id="coachUpdateBtn" maxWidth="Infinity" styleClass="btn-primary" text="Update Coach" />
+                <Button fx:id="coachDeleteBtn" maxWidth="Infinity" styleClass="btn-danger" text="Delete Coach" />
+                <Button fx:id="coachClearBtn" maxWidth="Infinity" text="Clear Fields" />
+            </children>
+            <padding>
+                <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+            </padding>
+        </VBox>
+    </right>
+</BorderPane>

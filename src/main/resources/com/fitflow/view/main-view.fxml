@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<BorderPane fx:id="mainRoot" prefHeight="700.0" prefWidth="1000.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.fitflow.controller.MainController">
+   <left>
+      <VBox prefWidth="220.0" styleClass="sidebar" BorderPane.alignment="CENTER">
+         <children>
+            <VBox alignment="CENTER" spacing="10.0">
+               <children>
+                  <Label text="FitFlow" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="28.0" />
+                     </font>
+                  </Label>
+                  <Separator opacity="0.2" prefWidth="150.0">
+                     <VBox.margin>
+                        <Insets bottom="20.0" left="20.0" right="20.0" />
+                     </VBox.margin>
+                  </Separator>
+               </children>
+            </VBox>
+            <Button fx:id="navOverviewBtn" alignment="BASELINE_LEFT" maxWidth="Infinity" styleClass="sidebar-button" text=" Overviews">
+               <graphic>
+                  <FontIcon iconColor="WHITE" iconLiteral="fas-chart-line" />
+               </graphic>
+            </Button>
+            <Button fx:id="navMembersBtn" alignment="BASELINE_LEFT" maxWidth="Infinity" styleClass="sidebar-button" text=" Members">
+               <graphic>
+                  <FontIcon iconColor="WHITE" iconLiteral="fas-users" />
+               </graphic>
+            </Button>
+            <Button fx:id="navCoachesBtn" alignment="BASELINE_LEFT" maxWidth="Infinity" styleClass="sidebar-button" text=" Coaches">
+               <graphic>
+                  <FontIcon iconColor="WHITE" iconLiteral="fas-dumbbell" />
+               </graphic>
+            </Button>
+            <Region VBox.vgrow="ALWAYS" />
+            <Button fx:id="logoutBtn" alignment="BASELINE_LEFT" maxWidth="Infinity" styleClass="sidebar-button" text=" Logout" style="-fx-text-fill: #ff6b6b;">
+               <graphic>
+                  <FontIcon iconColor="#ff6b6b" iconLiteral="fas-sign-out-alt" />
+               </graphic>
+               <VBox.margin>
+                  <Insets bottom="20.0" />
+               </VBox.margin>
+            </Button>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <BorderPane BorderPane.alignment="CENTER">
+         <top>
+            <HBox alignment="CENTER_LEFT" prefHeight="60.0" styleClass="header" BorderPane.alignment="CENTER">
+               <children>
+                  <Label fx:id="headerTitle" styleClass="header-title" text="FitFlow - Gym Management System" />
+                  <Region HBox.hgrow="ALWAYS" />
+                  <Label fx:id="userEmailLabel" textFill="#555555">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Label>
+               </children>
+               <padding>
+                  <Insets left="20.0" right="20.0" />
+               </padding>
+            </HBox>
+         </top>
+         <center>
+            <StackPane fx:id="contentArea" style="-fx-background-color: #f8f9fa;" BorderPane.alignment="CENTER" />
+         </center>
+      </BorderPane>
+   </center>
+</BorderPane>

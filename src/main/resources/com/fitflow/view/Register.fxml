@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="450.0" prefWidth="400.0" spacing="15.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.fitflow.controller.RegisterController">
+   <padding>
+      <Insets bottom="30.0" left="50.0" right="50.0" top="30.0" />
+   </padding>
+   <children>
+      <Label text="FitFlow Register">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+         <VBox.margin>
+            <Insets bottom="10.0" />
+         </VBox.margin>
+      </Label>
+      <TextField fx:id="usernameField" prefHeight="35.0" promptText="Username" />
+      <TextField fx:id="emailField" prefHeight="35.0" promptText="Email" />
+      <PasswordField fx:id="passwordField" prefHeight="35.0" promptText="Password" />
+      <Button fx:id="registerBtn" maxWidth="Infinity" prefHeight="35.0" style="-fx-background-color: #4CAF50; -fx-text-fill: white;" text="Register">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      <Hyperlink fx:id="loginLink" text="Already have an account? Login" />
+   </children>
+</VBox>

@@ -1,0 +1,188 @@
+/* FitFlow Modern Theme */
+
+.root {
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #001f3f;
+    -fx-padding: 20 0 0 0;
+}
+
+.sidebar-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 12 20 12 20;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-background-radius: 0;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-button-active {
+    -fx-background-color: #2196F3;
+}
+
+/* Header */
+.header {
+    -fx-background-color: white;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);
+}
+
+.header-title {
+    -fx-text-fill: #001f3f;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+/* Buttons */
+.btn-primary {
+    -fx-background-color: #2196F3;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #1976D2;
+}
+
+.btn-success {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.btn-success:hover {
+    -fx-background-color: #388E3C;
+}
+
+.btn-danger {
+    -fx-background-color: #f44336;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.btn-danger:hover {
+    -fx-background-color: #D32F2F;
+}
+
+/* Cards & Sections */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 12, 0, 0, 3);
+    -fx-padding: 12;
+}
+
+/* Stat Cards with Color Accents */
+.stat-card-blue {
+    -fx-border-color: #2196F3;
+    -fx-border-width: 0 0 0 4;
+    -fx-border-radius: 8;
+}
+
+.stat-card-green {
+    -fx-border-color: #4CAF50;
+    -fx-border-width: 0 0 0 4;
+    -fx-border-radius: 8;
+}
+
+.stat-card-orange {
+    -fx-border-color: #FF9800;
+    -fx-border-width: 0 0 0 4;
+    -fx-border-radius: 8;
+}
+
+.stat-card-purple {
+    -fx-border-color: #9C27B0;
+    -fx-border-width: 0 0 0 4;
+    -fx-border-radius: 8;
+}
+
+.stat-card-teal {
+    -fx-border-color: #009688;
+    -fx-border-width: 0 0 0 4;
+    -fx-border-radius: 8;
+}
+
+/* Stat Icons */
+.stat-icon {
+    -fx-font-size: 20px;
+    -fx-padding: 6;
+    -fx-background-radius: 6;
+}
+
+.stat-icon-blue {
+    -fx-text-fill: #2196F3;
+    -fx-background-color: rgba(33, 150, 243, 0.1);
+}
+
+.stat-icon-green {
+    -fx-text-fill: #4CAF50;
+    -fx-background-color: rgba(76, 175, 80, 0.1);
+}
+
+.stat-icon-orange {
+    -fx-text-fill: #FF9800;
+    -fx-background-color: rgba(255, 152, 0, 0.1);
+}
+
+.stat-icon-purple {
+    -fx-text-fill: #9C27B0;
+    -fx-background-color: rgba(156, 39, 176, 0.1);
+}
+
+.stat-icon-teal {
+    -fx-text-fill: #009688;
+    -fx-background-color: rgba(0, 150, 136, 0.1);
+}
+
+/* Stat Labels */
+.stat-title {
+    -fx-font-size: 12px;
+    -fx-text-fill: #777777;
+    -fx-font-weight: 600;
+}
+
+.stat-value {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #001f3f;
+    -fx-padding: 5 0 0 0;
+}
+
+/* Section Titles */
+.section-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+    -fx-padding: 5 0 5 0;
+}
+
+.section-subtitle {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #555555;
+}
+
+.section-icon {
+    -fx-font-size: 16px;
+}
+
+/* Activity & Notification Cards */
+.activity-card {
+    -fx-border-color: #2196F3;
+    -fx-border-width: 2 0 0 0;
+    -fx-border-radius: 8;
+}
+
+.notification-card {
+    -fx-border-color: #FF5722;
+    -fx-border-width: 2 0 0 0;
+    -fx-border-radius: 8;
+}

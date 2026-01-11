@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.fitflow.controller.MembersController">
+    <center>
+        <VBox spacing="10.0" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+            </padding>
+            <children>
+                <Label styleClass="section-title" text="Member List" />
+                <TableView fx:id="memberTable" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="memberIdCol" prefWidth="70.0" text="ID" />
+                        <TableColumn fx:id="memberNameCol" prefWidth="130.0" text="Name" />
+                        <TableColumn fx:id="memberPhoneCol" prefWidth="100.0" text="Phone" />
+                        <TableColumn fx:id="memberTypeCol" prefWidth="80.0" text="Type" />
+                        <TableColumn fx:id="memberStartCol" prefWidth="100.0" text="Start Date" />
+                        <TableColumn fx:id="memberEndCol" prefWidth="100.0" text="End Date" />
+                    </columns>
+                </TableView>
+            </children>
+        </VBox>
+    </center>
+    <right>
+        <VBox spacing="15.0" styleClass="card" BorderPane.alignment="CENTER">
+            <BorderPane.margin>
+                <Insets bottom="10.0" right="10.0" top="10.0" />
+            </BorderPane.margin>
+            <children>
+                <Label style="-fx-font-weight: bold;" text="Member Details" />
+                <TextField fx:id="memberNameField" promptText="Name" />
+                <TextField fx:id="memberPhoneField" promptText="Phone" />
+                <ComboBox fx:id="memberTypeComboBox" maxWidth="Infinity" promptText="Membership Type" />
+                <DatePicker fx:id="memberStartDatePicker" maxWidth="Infinity" promptText="Start Date" />
+                <DatePicker fx:id="memberEndDatePicker" maxWidth="Infinity" promptText="End Date" />
+                <Separator />
+                <Button fx:id="memberAddBtn" maxWidth="Infinity" styleClass="btn-success" text="Add Member" />
+                <Button fx:id="memberUpdateBtn" maxWidth="Infinity" styleClass="btn-primary" text="Update Member" />
+                <Button fx:id="memberDeleteBtn" maxWidth="Infinity" styleClass="btn-danger" text="Delete Member" />
+                <Button fx:id="memberClearBtn" maxWidth="Infinity" text="Clear Fields" />
+            </children>
+            <padding>
+                <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+            </padding>
+        </VBox>
+    </right>
+</BorderPane>

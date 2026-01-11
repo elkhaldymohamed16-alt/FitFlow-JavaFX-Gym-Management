@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="400.0" prefWidth="400.0" spacing="15.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.fitflow.controller.LoginController">
+   <padding>
+      <Insets bottom="30.0" left="50.0" right="50.0" top="30.0" />
+   </padding>
+   <children>
+      <Label text="FitFlow Login">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+         <VBox.margin>
+            <Insets bottom="10.0" />
+         </VBox.margin>
+      </Label>
+      <TextField fx:id="usernameField" prefHeight="35.0" promptText="Username" />
+      <PasswordField fx:id="passwordField" prefHeight="35.0" promptText="Password" />
+      <Button fx:id="loginBtn" maxWidth="Infinity" prefHeight="35.0" style="-fx-background-color: #2196F3; -fx-text-fill: white;" text="Login">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      <Hyperlink fx:id="registerLink" text="Don't have an account? Register" />
+   </children>
+</VBox>
